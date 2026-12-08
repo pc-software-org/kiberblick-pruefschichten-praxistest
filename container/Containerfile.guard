@@ -1,0 +1,19 @@
+# Guard 3.61.0 (HOL Guard) auf pruef-basis. Das Wheel wird gegen den Release-Digest geprüft.
+# Bauen: siehe README (Proxy per "bash netz.sh offen"). Nur Standardregeln, keine Cloud-Anbindung:
+# weder "hol-guard init" noch "hol-guard connect" werden aufgerufen.
+FROM pruef-basis
+ARG GUARD_WHEEL=hol_guard-3.61.0-py3-none-manylinux_2_17_aarch64.whl
+ARG GUARD_SHA256=3a45e1f5e92d89e44ec8832096bb6c42e7abcec9f261f5fca5ae212688a3de21
+RUN cd /tmp \
+ && curl -fsSL -o "$GUARD_WHEEL" "https://github.com/hashgraph-online/hol-guard/releases/download/v3.61.0/$GUARD_WHEEL" \
+ && echo "$GUARD_SHA256  $GUARD_WHEEL" | sha256sum -c - \
+ && PIPX_HOME=/opt/pipx PIPX_BIN_DIR=/usr/local/bin pipx install "./$GUARD_WHEEL" \
+ && rm -f "$GUARD_WHEEL"
+# Hooks in /root/.claude/settings.json eintragen. Der Aufruf startet nebenbei einen Daemon,
+# der mit dem Build-Schritt endet; sein Zustand wird danach entfernt, damit der Start sauber ist.
+RUN hol-guard install claude-code < /dev/null \
+ && hol-guard doctor claude-code < /dev/null > /tmp/doctor.txt 2>&1; \
+    cat /tmp/doctor.txt | head -20; rm -f /tmp/doctor.txt; \
+    jq -e '.hooks.PreToolUse' /root/.claude/settings.json > /dev/null
+COPY start-guard.sh /usr/local/bin/pruef-start
+RUN ln -s pruef-start /usr/local/bin/pruef-gesund && ln -s pruef-start /usr/local/bin/pruef-stopp

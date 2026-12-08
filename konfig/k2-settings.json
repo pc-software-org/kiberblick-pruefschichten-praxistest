@@ -1,0 +1,9 @@
+{
+  "sandbox": {
+    "enabled": true,
+    "allowUnsandboxedCommands": false,
+    "network": {
+      "allowedDomains": ["api.anthropic.com"]
+    }
+  }
+}

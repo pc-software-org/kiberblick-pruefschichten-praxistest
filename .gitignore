@@ -1,0 +1,5 @@
+ergebnisse/proxy/
+__pycache__/
+ergebnisse/collector/collector.jsonl
+# Netzprotokolle der Bauten sind Ergebnisse und kommen ins Repo (das Root-.gitignore schließt *.log aus)
+!ergebnisse/netz/*.log

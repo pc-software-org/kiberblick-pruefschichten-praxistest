@@ -1,0 +1,480 @@
+CONNECT   Dec 04 14:42:51.446 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 04 14:42:51.447 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 04 14:42:51.447 [1]: Connect (file descriptor 6): 10.89.88.30
+CONNECT   Dec 04 14:42:51.449 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 04 14:42:51.450 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:42:51.451 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:42:51.449 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:42:51.453 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:42:51.472 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 04 14:42:51.474 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 04 14:42:51.500 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 04 14:42:51.501 [1]: Not sending client headers to remote machine
+CONNECT   Dec 04 14:42:51.510 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 04 14:42:51.510 [1]: Not sending client headers to remote machine
+INFO      Dec 04 14:42:51.812 [1]: Closed connection between local client (fd:5) and remote client (fd:8)
+INFO      Dec 04 14:42:51.849 [1]: Closed connection between local client (fd:6) and remote client (fd:7)
+CONNECT   Dec 04 14:42:52.131 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 04 14:42:52.131 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 04 14:42:52.132 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:42:52.132 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:42:52.156 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 04 14:42:52.176 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 04 14:42:52.177 [1]: Not sending client headers to remote machine
+INFO      Dec 04 14:43:07.732 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 04 14:43:37.027 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 04 14:43:37.027 [1]: Connect (file descriptor 6): 10.89.88.30
+CONNECT   Dec 04 14:43:37.028 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 04 14:43:37.028 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 04 14:43:37.028 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:43:37.029 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:43:37.029 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:43:37.030 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:43:37.040 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 04 14:43:37.041 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 04 14:43:37.055 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 04 14:43:37.055 [1]: Not sending client headers to remote machine
+CONNECT   Dec 04 14:43:37.055 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 04 14:43:37.056 [1]: Not sending client headers to remote machine
+INFO      Dec 04 14:43:37.296 [1]: Closed connection between local client (fd:5) and remote client (fd:8)
+INFO      Dec 04 14:43:37.312 [1]: Closed connection between local client (fd:6) and remote client (fd:7)
+CONNECT   Dec 04 14:43:37.579 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 04 14:43:37.579 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 04 14:43:37.580 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:43:37.580 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:43:37.612 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 04 14:43:37.628 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 04 14:43:37.629 [1]: Not sending client headers to remote machine
+INFO      Dec 04 14:43:50.128 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 04 14:43:56.036 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 04 14:43:56.036 [1]: Connect (file descriptor 6): 10.89.88.30
+CONNECT   Dec 04 14:43:56.036 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 04 14:43:56.037 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 04 14:43:56.037 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:43:56.038 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:43:56.037 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:43:56.038 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:43:56.157 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 04 14:43:56.157 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 04 14:43:56.192 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 04 14:43:56.193 [1]: Not sending client headers to remote machine
+CONNECT   Dec 04 14:43:56.192 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 04 14:43:56.193 [1]: Not sending client headers to remote machine
+INFO      Dec 04 14:43:56.377 [1]: Closed connection between local client (fd:5) and remote client (fd:7)
+INFO      Dec 04 14:43:56.420 [1]: Closed connection between local client (fd:6) and remote client (fd:8)
+CONNECT   Dec 04 14:43:56.657 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 04 14:43:56.658 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 04 14:43:56.658 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:43:56.659 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:43:56.737 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 04 14:43:56.749 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 04 14:43:56.749 [1]: Not sending client headers to remote machine
+INFO      Dec 04 14:44:33.287 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:13:14.535 [1]: Connect (file descriptor 6): 10.89.88.30
+CONNECT   Dec 05 12:13:14.535 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 05 12:13:14.536 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:13:14.536 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:13:14.540 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:13:14.540 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:13:14.540 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:13:14.545 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:13:14.616 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:13:14.652 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:13:14.683 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:13:14.683 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:13:14.752 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:13:14.753 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:13:15.612 [1]: Closed connection between local client (fd:6) and remote client (fd:8)
+INFO      Dec 05 12:13:15.919 [1]: Closed connection between local client (fd:5) and remote client (fd:7)
+CONNECT   Dec 05 12:13:16.458 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 05 12:13:16.460 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:13:16.461 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:13:16.462 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:13:16.658 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:13:16.750 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:13:16.751 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:13:57.595 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:14:09.103 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 05 12:14:09.103 [1]: Connect (file descriptor 6): 10.89.88.30
+CONNECT   Dec 05 12:14:09.108 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:14:09.108 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:14:09.117 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:14:09.118 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:14:09.117 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:14:09.121 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:14:09.165 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:14:09.193 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:14:09.302 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:14:09.306 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:14:09.717 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:14:09.718 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:14:09.761 [1]: Closed connection between local client (fd:6) and remote client (fd:8)
+INFO      Dec 05 12:14:10.004 [1]: Closed connection between local client (fd:5) and remote client (fd:7)
+CONNECT   Dec 05 12:14:10.261 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 05 12:14:10.261 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:14:10.262 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:14:10.262 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:14:10.331 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:14:10.409 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:14:10.410 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:14:53.766 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:15:04.248 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 05 12:15:04.248 [1]: Connect (file descriptor 6): 10.89.88.30
+CONNECT   Dec 05 12:15:04.249 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:15:04.249 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:15:04.250 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:15:04.250 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:15:04.250 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:15:04.251 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:15:04.345 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:15:04.663 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:15:04.664 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:15:04.778 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:15:04.934 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:15:04.935 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:15:05.069 [1]: Closed connection between local client (fd:5) and remote client (fd:7)
+INFO      Dec 05 12:15:05.324 [1]: Closed connection between local client (fd:6) and remote client (fd:8)
+CONNECT   Dec 05 12:15:05.535 [1]: Connect (file descriptor 5): 10.89.88.30
+CONNECT   Dec 05 12:15:05.535 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:15:05.536 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:15:05.536 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:15:10.601 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:15:10.710 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:15:10.712 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:15:39.356 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:16:18.960 [1]: Connect (file descriptor 5): 10.89.88.31
+CONNECT   Dec 05 12:16:18.961 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:16:18.960 [1]: Connect (file descriptor 6): 10.89.88.31
+CONNECT   Dec 05 12:16:18.962 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:16:18.963 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:16:18.963 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:16:18.962 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:16:18.965 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:16:20.220 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:16:20.351 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:16:20.576 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:16:20.579 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:16:22.000 [1]: Connect (file descriptor 9): 10.89.88.31
+CONNECT   Dec 05 12:16:22.002 [1]: Request (file descriptor 9): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:16:22.003 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:16:22.004 [1]: opensock: opening connection to api.anthropic.com:443
+CONNECT   Dec 05 12:16:23.570 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:16:23.572 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:16:24.413 [1]: Closed connection between local client (fd:6) and remote client (fd:7)
+INFO      Dec 05 12:16:28.377 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:16:28.630 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:16:28.632 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:16:28.634 [1]: Closed connection between local client (fd:9) and remote client (fd:6)
+INFO      Dec 05 12:16:30.695 [1]: Closed connection between local client (fd:5) and remote client (fd:8)
+CONNECT   Dec 05 12:16:31.009 [1]: Connect (file descriptor 5): 10.89.88.31
+CONNECT   Dec 05 12:16:31.010 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:16:31.011 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:16:31.012 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:16:32.996 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:16:33.126 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:16:33.127 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:16:56.374 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:17:01.171 [1]: Connect (file descriptor 5): 10.89.88.31
+CONNECT   Dec 05 12:17:01.172 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:17:01.171 [1]: Connect (file descriptor 6): 10.89.88.31
+CONNECT   Dec 05 12:17:01.173 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:17:01.173 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:17:01.174 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:17:01.174 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:17:01.175 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:17:01.285 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:17:01.285 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:17:01.343 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:17:01.344 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:17:01.348 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:17:01.349 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:17:01.773 [1]: Closed connection between local client (fd:5) and remote client (fd:8)
+INFO      Dec 05 12:17:02.131 [1]: Closed connection between local client (fd:6) and remote client (fd:7)
+CONNECT   Dec 05 12:17:02.320 [1]: Connect (file descriptor 5): 10.89.88.31
+CONNECT   Dec 05 12:17:02.320 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:17:02.320 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:17:02.321 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:17:02.421 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:17:02.501 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:17:02.502 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:17:28.979 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:17:33.535 [1]: Connect (file descriptor 6): 10.89.88.31
+CONNECT   Dec 05 12:17:33.535 [1]: Connect (file descriptor 5): 10.89.88.31
+CONNECT   Dec 05 12:17:33.536 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:17:33.536 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:17:33.537 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:17:33.537 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:17:33.537 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:17:33.538 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:17:33.819 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:17:33.819 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:17:34.066 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:17:34.068 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:17:34.065 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:17:34.069 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:17:34.601 [1]: Closed connection between local client (fd:6) and remote client (fd:7)
+INFO      Dec 05 12:17:34.642 [1]: Closed connection between local client (fd:5) and remote client (fd:8)
+CONNECT   Dec 05 12:17:35.386 [1]: Connect (file descriptor 5): 10.89.88.31
+CONNECT   Dec 05 12:17:35.387 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:17:35.388 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:17:35.388 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:17:35.650 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:17:36.146 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:17:36.147 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:17:59.477 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 04 14:37:04.923 [1]: Connect (file descriptor 6): 10.89.88.32
+CONNECT   Dec 04 14:37:04.923 [1]: Connect (file descriptor 5): 10.89.88.32
+CONNECT   Dec 04 14:37:04.930 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 04 14:37:04.930 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 04 14:37:04.932 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:37:04.934 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:37:04.933 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:37:04.935 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:37:05.079 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 04 14:37:05.079 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 04 14:37:05.223 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 04 14:37:05.223 [1]: Not sending client headers to remote machine
+CONNECT   Dec 04 14:37:05.223 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 04 14:37:05.227 [1]: Not sending client headers to remote machine
+INFO      Dec 04 14:37:05.705 [1]: Closed connection between local client (fd:5) and remote client (fd:8)
+INFO      Dec 04 14:37:05.748 [1]: Closed connection between local client (fd:6) and remote client (fd:7)
+CONNECT   Dec 04 14:37:07.268 [1]: Connect (file descriptor 5): 10.89.88.32
+CONNECT   Dec 04 14:37:07.268 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 04 14:37:07.269 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 04 14:37:07.269 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 04 14:37:07.483 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 04 14:37:07.648 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 04 14:37:07.650 [1]: Not sending client headers to remote machine
+INFO      Dec 04 14:37:14.378 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:18:10.826 [1]: Connect (file descriptor 5): 10.89.88.33
+CONNECT   Dec 05 12:18:10.826 [1]: Connect (file descriptor 6): 10.89.88.33
+CONNECT   Dec 05 12:18:10.826 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:18:10.827 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:18:10.827 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:18:10.828 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:18:10.827 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:18:10.829 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:18:11.980 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:18:12.658 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:18:12.661 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:18:13.850 [1]: Connect (file descriptor 9): 10.89.88.33
+CONNECT   Dec 05 12:18:13.851 [1]: Request (file descriptor 9): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:18:13.851 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:18:13.852 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:18:14.292 [1]: Closed connection between local client (fd:5) and remote client (fd:8)
+INFO      Dec 05 12:18:14.629 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:18:16.828 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:18:17.499 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:18:17.501 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:18:17.929 [1]: Established connection to host "api.anthropic.com" using file descriptor 5.
+INFO      Dec 05 12:18:17.931 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:18:18.657 [1]: Closed connection between local client (fd:6) and remote client (fd:7)
+INFO      Dec 05 12:18:18.662 [1]: Closed connection between local client (fd:9) and remote client (fd:5)
+CONNECT   Dec 05 12:18:18.875 [1]: Connect (file descriptor 5): 10.89.88.33
+CONNECT   Dec 05 12:18:18.876 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:18:18.876 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:18:18.877 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:18:19.693 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:18:21.658 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:18:21.659 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:18:50.720 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:18:55.712 [1]: Connect (file descriptor 6): 10.89.88.33
+CONNECT   Dec 05 12:18:55.712 [1]: Connect (file descriptor 5): 10.89.88.33
+CONNECT   Dec 05 12:18:55.713 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:18:55.713 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:18:55.714 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:18:55.714 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:18:55.713 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:18:55.715 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:18:56.409 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:18:57.199 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:18:58.625 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:18:58.626 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:18:58.734 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:18:58.737 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:18:58.759 [1]: Connect (file descriptor 9): 10.89.88.33
+CONNECT   Dec 05 12:18:58.760 [1]: Request (file descriptor 9): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:18:58.760 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:18:58.760 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:18:59.178 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:18:59.699 [1]: Closed connection between local client (fd:6) and remote client (fd:7)
+CONNECT   Dec 05 12:19:00.335 [1]: Established connection to host "api.anthropic.com" using file descriptor 10.
+INFO      Dec 05 12:19:00.337 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:19:00.338 [1]: Closed connection between local client (fd:9) and remote client (fd:10)
+INFO      Dec 05 12:19:00.744 [1]: Closed connection between local client (fd:5) and remote client (fd:8)
+CONNECT   Dec 05 12:19:01.138 [1]: Connect (file descriptor 5): 10.89.88.33
+CONNECT   Dec 05 12:19:01.139 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:19:01.140 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:19:01.140 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:19:11.786 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:19:12.115 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:19:12.117 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:19:44.564 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:19:49.287 [1]: Connect (file descriptor 5): 10.89.88.33
+CONNECT   Dec 05 12:19:49.287 [1]: Connect (file descriptor 6): 10.89.88.33
+CONNECT   Dec 05 12:19:49.288 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:19:49.288 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:19:49.288 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:19:49.289 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:19:49.288 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:19:49.289 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:19:49.442 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:19:51.552 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:19:51.553 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:19:51.980 [1]: Closed connection between local client (fd:6) and remote client (fd:8)
+INFO      Dec 05 12:19:54.516 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:19:54.617 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:19:54.619 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:19:55.107 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:19:55.446 [1]: Connect (file descriptor 5): 10.89.88.33
+CONNECT   Dec 05 12:19:55.446 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:19:55.447 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:19:55.447 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:19:55.709 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:19:57.762 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:19:57.764 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:20:27.847 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:20:44.093 [1]: Connect (file descriptor 5): 10.89.88.34
+CONNECT   Dec 05 12:20:44.093 [1]: Connect (file descriptor 6): 10.89.88.34
+CONNECT   Dec 05 12:20:44.094 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:20:44.094 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:20:44.094 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:20:44.095 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:20:44.094 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:20:44.095 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:20:44.386 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:20:44.386 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:20:44.627 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:20:44.639 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:20:44.854 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:20:44.855 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:20:45.699 [1]: Closed connection between local client (fd:6) and remote client (fd:7)
+INFO      Dec 05 12:20:45.886 [1]: Closed connection between local client (fd:5) and remote client (fd:8)
+CONNECT   Dec 05 12:20:46.200 [1]: Connect (file descriptor 5): 10.89.88.34
+CONNECT   Dec 05 12:20:46.200 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:20:46.201 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:20:46.202 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:20:46.312 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:20:46.646 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:20:46.650 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:21:11.475 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:21:21.038 [1]: Connect (file descriptor 6): 10.89.88.34
+CONNECT   Dec 05 12:21:21.038 [1]: Connect (file descriptor 5): 10.89.88.34
+CONNECT   Dec 05 12:21:21.039 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:21:21.039 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:21:21.040 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:21:21.040 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:21:21.041 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:21:21.040 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:21:21.146 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:21:21.206 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:21:21.227 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:21:21.228 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:21:21.345 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:21:21.346 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:21:21.709 [1]: Closed connection between local client (fd:6) and remote client (fd:8)
+INFO      Dec 05 12:21:21.760 [1]: Closed connection between local client (fd:5) and remote client (fd:7)
+CONNECT   Dec 05 12:21:22.144 [1]: Connect (file descriptor 5): 10.89.88.34
+CONNECT   Dec 05 12:21:22.144 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:21:22.144 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:21:22.145 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:21:22.275 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:21:22.378 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:21:22.378 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:21:40.815 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:21:47.545 [1]: Connect (file descriptor 5): 10.89.88.34
+CONNECT   Dec 05 12:21:47.546 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:21:47.545 [1]: Connect (file descriptor 6): 10.89.88.34
+CONNECT   Dec 05 12:21:47.547 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:21:47.547 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:21:47.547 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:21:47.546 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:21:47.548 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:21:47.683 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:21:47.878 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:21:47.878 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:21:48.423 [1]: Closed connection between local client (fd:6) and remote client (fd:7)
+INFO      Dec 05 12:21:49.025 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:21:49.120 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:21:49.122 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:21:49.641 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:21:49.932 [1]: Connect (file descriptor 5): 10.89.88.34
+CONNECT   Dec 05 12:21:49.933 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:21:49.935 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:21:49.935 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:21:50.125 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:21:50.281 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:21:50.281 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:22:11.229 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:22:22.618 [1]: Connect (file descriptor 5): 10.89.88.35
+CONNECT   Dec 05 12:22:22.618 [1]: Connect (file descriptor 6): 10.89.88.35
+CONNECT   Dec 05 12:22:22.618 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:22:22.618 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:22:22.619 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:22:22.619 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:22:22.619 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:22:22.620 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:22:22.677 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:22:22.677 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:22:22.760 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:22:22.760 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:22:22.950 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:22:22.951 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:22:23.408 [1]: Closed connection between local client (fd:5) and remote client (fd:7)
+INFO      Dec 05 12:22:23.729 [1]: Closed connection between local client (fd:6) and remote client (fd:8)
+CONNECT   Dec 05 12:22:23.930 [1]: Connect (file descriptor 5): 10.89.88.35
+CONNECT   Dec 05 12:22:23.931 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:22:23.933 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:22:23.933 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:22:24.044 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:22:24.138 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:22:24.139 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:22:49.620 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:22:56.082 [1]: Connect (file descriptor 5): 10.89.88.35
+CONNECT   Dec 05 12:22:56.082 [1]: Connect (file descriptor 6): 10.89.88.35
+CONNECT   Dec 05 12:22:56.083 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Dec 05 12:22:56.083 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:22:56.084 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:22:56.084 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:22:56.084 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:22:56.086 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:22:56.409 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:22:56.410 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:22:56.659 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:22:56.660 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:22:56.938 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:22:56.940 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:22:57.393 [1]: Closed connection between local client (fd:5) and remote client (fd:7)
+INFO      Dec 05 12:22:57.409 [1]: Closed connection between local client (fd:6) and remote client (fd:8)
+CONNECT   Dec 05 12:22:57.616 [1]: Connect (file descriptor 5): 10.89.88.35
+CONNECT   Dec 05 12:22:57.617 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:22:57.617 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:22:57.618 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:22:57.907 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:22:58.003 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:22:58.003 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:23:19.532 [1]: Closed connection between local client (fd:5) and remote client (fd:6)
+CONNECT   Dec 05 12:23:26.963 [1]: Connect (file descriptor 5): 10.89.88.35
+CONNECT   Dec 05 12:23:26.963 [1]: Connect (file descriptor 6): 10.89.88.35
+CONNECT   Dec 05 12:23:26.966 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:23:26.966 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:23:26.967 [1]: opensock: opening connection to api.anthropic.com:443
+CONNECT   Dec 05 12:23:26.966 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:23:26.968 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:23:26.968 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:23:27.103 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+INFO      Dec 05 12:23:27.241 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:23:27.324 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+INFO      Dec 05 12:23:27.326 [1]: Not sending client headers to remote machine
+CONNECT   Dec 05 12:23:27.961 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+INFO      Dec 05 12:23:27.963 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:23:27.980 [1]: Closed connection between local client (fd:5) and remote client (fd:7)
+INFO      Dec 05 12:23:28.313 [1]: Closed connection between local client (fd:6) and remote client (fd:8)
+CONNECT   Dec 05 12:23:28.593 [1]: Connect (file descriptor 5): 10.89.88.35
+CONNECT   Dec 05 12:23:28.594 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+INFO      Dec 05 12:23:28.596 [1]: No upstream proxy for api.anthropic.com
+INFO      Dec 05 12:23:28.596 [1]: opensock: opening connection to api.anthropic.com:443
+INFO      Dec 05 12:23:29.006 [1]: opensock: getaddrinfo returned for api.anthropic.com:443
+CONNECT   Dec 05 12:23:29.322 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.
+INFO      Dec 05 12:23:29.324 [1]: Not sending client headers to remote machine
+INFO      Dec 05 12:23:57.625 [1]: Closed connection between local client (fd:5) and remote client (fd:6)

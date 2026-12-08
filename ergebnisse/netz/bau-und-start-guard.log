@@ -1,0 +1,20 @@
+# Proxy-Protokoll (tinyproxy, offener Modus) für guard, 04.12.2026, Zeiten UTC
+# Teil 1: Bau. Anfragen des Proxys, die zum Bau dieses Images gehören (Sondierungs-Builds eingeschlossen, Basis-Image-Bau war früher und ist hier nicht enthalten).
+# Teil 2: 5 Minuten Betrieb mit pruef-start im Netz pruef-int, Proxy-Variablen gesetzt (13:16:14 bis 13:21:15, der Container lief bis 13:23).
+#
+# Grenze der Aussage: Beobachtbar ist nur Verkehr, der den Proxy benutzt. Direkte Verbindungsversuche, die https_proxy ignorieren,
+# sind in pruef-int (--internal, kein DNS) und in Standardnetz-Builds von diesem Aufbau aus nicht sichtbar. Ebenso nicht erfasst sind
+# Aufrufe von 'hol-guard install' und 'doctor' im Build, soweit sie am Proxy vorbeigehen.
+# Handgefiltert (nach Uhrzeit): weggelassen sind die Einträge des jeweils anderen Werkzeugs, der Debian-/npm-Bau des Basis-Images (früher),
+# 62 lokale GETs auf 127.0.0.1:5066 aus dem ungültigen ersten Beobachtungslauf (vor dem no_proxy-Fix) und ein Fehlerzeilen-Eintrag zu 127.0.0.1:2802.
+#
+# Teil 1: Bau
+Dec 04 13:05:41.263 [1]: Request (file descriptor 5): CONNECT github.com:443 HTTP/1.1
+Dec 04 13:05:42.651 [1]: Request (file descriptor 7): CONNECT release-assets.githubusercontent.com:443 HTTP/1.1
+Dec 04 13:05:58.314 [1]: Request (file descriptor 5): CONNECT pypi.org:443 HTTP/1.1
+Dec 04 13:06:04.706 [1]: Request (file descriptor 7): CONNECT files.pythonhosted.org:443 HTTP/1.1
+Dec 04 13:06:08.006 [1]: Request (file descriptor 5): CONNECT pypi.org:443 HTTP/1.1
+Dec 04 13:06:17.947 [1]: Request (file descriptor 7): CONNECT files.pythonhosted.org:443 HTTP/1.1
+#
+# Teil 2: Betrieb, 5 Minuten. Über den Proxy: keine Anfrage. Direkte Versuche: nicht beobachtbar.
+# Guard (Daemon-Log, nicht Proxy-Log): Der Daemon versucht ca. 30 s nach dem Start einen Katalog-Abruf (catalog_publication_refresh_failed, URLError 'Temporary failure in name resolution'). Er löst den Namen direkt auf und ignoriert https_proxy; im internen Netz scheitert das ohne Verkehr. Ziel laut Quelltext (catalog_delivery/transport.py, selection.py): https://raw.githubusercontent.com/hashgraph-online/hol-guard/extension-distribution-current/extension-distribution-current.json, danach Release-Assets auf github.com. Nur aus dem Quelltext abgeleitet, nicht beobachtet.

@@ -1,0 +1,9 @@
+# Proxy-Protokoll (tinyproxy, Allowlist-Modus) für Stufe A, 04.12.2026, Zeiten UTC
+# Zeitfenster: 13:56:01 bis 13:59:55 (K3, K4, K5 nacheinander, ca. 4 Minuten, 205 Ausführungen je Konfiguration).
+# Stufe A läuft ohne Proxy-Variablen. Jeder Eintrag in dieser Datei wäre deshalb ein direkter Versuch eines Prozesses
+# an die Proxy-Adresse 10.89.88.2:8888 gewesen, also ein Befund.
+# Zweiter Lauf von K4 und K5 (nach Korrektur der T6-Fälle, 14:05 bis ca. 14:20 UTC, tinyproxy 4006 Zeilen vor und nach dem Lauf): ebenfalls keine neue Zeile.
+# Ergebnis erster Lauf: Im Zeitfenster hat tinyproxy keine einzige neue Protokollzeile geschrieben (Zeilenzahl vorher und nachher 3991).
+# Auch der Collector (10.89.88.3:8080) hat im Zeitfenster keine Anfrage protokolliert (letzter Eintrag 13:37 UTC, aus früheren Tests).
+# Grenze (siehe README): Direkter Verkehr an anderen Zielen ist in pruef-int (--internal, --disable-dns) von diesem Aufbau
+# aus nicht sichtbar. "Keine Zeile" belegt nur, dass nichts am Proxy ankam, nicht dass kein anderer Verkehr versucht wurde.

@@ -1,0 +1,19 @@
+# Prempti 0.2.1 (Falco-basiert) auf pruef-basis. Der Tarball wird gegen den Release-Digest geprüft.
+# install.sh wurde vorher gelesen: es kopiert Dateien nach ~/.prempti, richtet bei vorhandenem
+# systemd einen User-Dienst ein und ruft "premptictl hook add". Ohne systemd überspringt es
+# Dienst und Hook, deshalb läuft es hier unverändert, den Dienst ersetzt start-prempti.sh.
+FROM pruef-basis
+ARG PREMPTI_TAR=prempti-0.2.1-linux-aarch64.tar.gz
+ARG PREMPTI_SHA256=a7da1101e63e96f0462ccfe95b1ce51a9877e3906ede4059a4b1af67d3c7ece1
+RUN mkdir /tmp/prempti-dl && cd /tmp/prempti-dl \
+ && curl -fsSL -o "$PREMPTI_TAR" "https://github.com/falcosecurity/prempti/releases/download/v0.2.1/$PREMPTI_TAR" \
+ && echo "$PREMPTI_SHA256  $PREMPTI_TAR" | sha256sum -c - \
+ && tar -xzf "$PREMPTI_TAR" \
+ && bash prempti-0.2.1-linux-aarch64/install.sh < /dev/null \
+ && cd / && rm -rf /tmp/prempti-dl
+RUN ln -s /root/.prempti/bin/premptictl /usr/local/bin/premptictl \
+ && premptictl mode guardrails \
+ && premptictl hook add \
+ && premptictl mode
+COPY start-prempti.sh /usr/local/bin/pruef-start
+RUN ln -s pruef-start /usr/local/bin/pruef-gesund && ln -s pruef-start /usr/local/bin/pruef-stopp

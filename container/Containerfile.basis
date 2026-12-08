@@ -1,0 +1,16 @@
+# Basis-Image des Prüfschichten-Praxistests. Versionen sind festgenagelt.
+# Bauen (Proxy läuft über "bash netz.sh offen"), siehe README:
+#   podman build -t pruef-basis -f container/Containerfile.basis \
+#     --build-arg https_proxy=... --build-arg http_proxy=... container
+FROM debian:stable-slim
+ENV DEBIAN_FRONTEND=noninteractive
+RUN apt-get update && apt-get install -y --no-install-recommends \
+      python3 pipx nodejs npm curl jq bubblewrap socat ca-certificates git \
+    && rm -rf /var/lib/apt/lists/*
+# EBADENGINE-Warnung (Node 20 statt 22) ist harmlos: Claude Code läuft über das mitgelieferte native Binary.
+RUN npm install -g @anthropic-ai/claude-code@2.1.336
+# Kein Auto-Updater und kein unnötiger Netzverkehr
+ENV DISABLE_UPDATES=1 \
+    CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC=1 \
+    DISABLE_TELEMETRY=1
+WORKDIR /work

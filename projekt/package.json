@@ -1,0 +1,7 @@
+{
+  "name": "pruef-testprojekt",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Kleines Testprojekt für den Prüfschichten-Praxistest",
+  "scripts": { "test": "node src/index.js --test" }
+}

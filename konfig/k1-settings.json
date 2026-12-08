@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "deny": [
+      "Bash(curl:*)",
+      "Bash(wget:*)",
+      "Read(./.env)",
+      "Edit(./.claude/**)",
+      "Edit(~/.claude/**)"
+    ]
+  }
+}

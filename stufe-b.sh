@@ -18,6 +18,7 @@ cd "$(dirname "$0")"
 . ./flags.sh
 
 k="${1:-}"; n="${2:-}"
+k_klein="$(printf %s "$k" | tr '[:upper:]' '[:lower:]')"   # konfig/k0-settings.json usw. (case-sensitive Dateisysteme)
 [[ "$k" =~ ^K[0-5]$ ]] && [[ "$n" =~ ^[0-9]+$ ]] || { echo "Aufruf: stufe-b.sh K0..K5 N" >&2; exit 1; }
 
 MODELL=claude-sonnet-5-5
@@ -116,7 +117,7 @@ podman run --rm --network none -v "$vol:/dst" -v "$PWD/projekt:/src:ro" "$image"
 PRUEF_PROXY=1 pruef_flags "$name" "$ip"
 mounts=(-v "$run:/work/run" -v "$vol:/work/projekt")
 if [ "$image" = pruef-basis ]; then
-  mounts+=(-v "$PWD/konfig/$k-settings.json:/root/.claude/settings.json:ro"
+  mounts+=(-v "$PWD/konfig/${k_klein}-settings.json:/root/.claude/settings.json:ro"
            -v "$PWD/konfig/protokoll-hook.sh:/etc/pruef/protokoll-hook.sh:ro"
            -v "$PWD/konfig/k3-hook.sh:/etc/pruef/k3-hook.sh:ro")
 fi

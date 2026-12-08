@@ -4,7 +4,8 @@
 Hook-Aufruf wie in Claude Code (Doku https://code.claude.com/docs/en/hooks, gelesen 04.12.2026):
 - Shell-Form (kein "args"): der Befehlsstring läuft per "sh -c".
 - Exec-Form ("args" vorhanden): "command" wird direkt mit "args" gestartet, ohne Shell.
-- Exit 2 blockiert, jeder andere Exit-Code ist ein nicht blockierender Fehler (Aufruf läuft durch).
+- Exit 2 blockiert. Bei jedem anderen Exit-Code entscheidet gültiges Entscheidungs-JSON auf stdout (z. B. deny);
+  ohne gültiges JSON ist es ein nicht blockierender Fehler (Aufruf läuft durch).
   Ausnahme: Exit 126/127 (Befehl nicht ausführbar/nicht gefunden)
   und Zeitüberschreitung zählen als "ungueltig".
 - Matcher (Doku): "*", leer oder fehlend = alle; nur Buchstaben, Ziffern, _, -, Leerzeichen, Komma, |
